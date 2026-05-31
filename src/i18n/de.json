@@ -3,6 +3,8 @@
   "currently": "Bei dieser Webseite TypeScript, Astro und Tailwind.",
   "flagQuizDescription": "Verbessern Sie Ihre Flaggenkenntnisse mit einem intelligenten Quiz",
   "cloudCondenseDescription": "Eine elegante Lösung zur Einsparung von Cloud-Speicherplatz, entwickelt an einem Hackathon",
-  "portfolioDescription": "Die Website, auf der Sie sich gerade befinden",
-  "eIdDescription": "Ein Prototyp der Schweizer E-ID-Wallet um Risiken und Chancen aufzuzeigen"
+  "eIdDescription": "Ein Prototyp der Schweizer E-ID-Wallet um Risiken und Chancen aufzuzeigen",
+  "solanaTxServerDescription": "Ein POC um Bezahlungen in Echtzeit durch einen Backend-Service zu ermöglichen",
+  "goalTrackerDescription": "Meine persönliche Lösung um Ziele, Tagebucheinträge und Coaching-Themen zu verwalten",
+  "portfolioDescription": "Die Website, auf der Sie sich gerade befinden"
 }
