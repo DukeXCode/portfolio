@@ -1,10 +1,14 @@
 {
-  "slogan": "Entwicklung von skalierbaren Apps mit modernen Technologien.",
-  "currently": "Bei dieser Webseite TypeScript, Astro und Tailwind.",
-  "flagQuizDescription": "Verbessern Sie Ihre Flaggenkenntnisse mit einem intelligenten Quiz",
-  "cloudCondenseDescription": "Eine elegante Lösung zur Einsparung von Cloud-Speicherplatz, entwickelt an einem Hackathon",
-  "eIdDescription": "Ein Prototyp der Schweizer E-ID-Wallet um Risiken und Chancen aufzuzeigen",
-  "solanaTxServerDescription": "Ein POC um Bezahlungen in Echtzeit durch einen Backend-Service zu ermöglichen",
-  "goalTrackerDescription": "Meine persönliche Lösung um Ziele, Tagebucheinträge und Coaching-Themen zu verwalten",
-  "portfolioDescription": "Die Website, auf der Sie sich gerade befinden"
+  "projects": "Projekte",
+  "view": "Projekte ansehen",
+  "role": "Full-Stack-Entwickler",
+  "intro": "Ich entwickle Web-Apps, mobile Prototypen und Backend-Dienste. Zurzeit arbeite ich mit TypeScript, Astro und Tailwind CSS.",
+  "face": "Gesichtsausdruck des Computers ändern",
+  "top": "Nach oben",
+  "flag": "Ein Quiz zum Üben und Erkennen von Flaggen aus aller Welt.",
+  "id": "Ein Wallet-Prototyp zur Untersuchung der Chancen und Risiken der Schweizer E-ID.",
+  "cloud": "Ein Hackathon-Projekt, um Speicherplatz in der Cloud zu sparen.",
+  "solana": "Ein Machbarkeitsnachweis für die Verarbeitung von Solana-Zahlungen in Echtzeit.",
+  "goals": "Mein persönliches Werkzeug für Ziele, Tagebucheinträge und Coaching-Themen.",
+  "site": "Der Quellcode dieses Portfolios, inklusive Pixelgrafiken."
 }

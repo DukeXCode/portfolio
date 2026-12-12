@@ -1,10 +1,14 @@
 {
-  "slogan": "Building scalable applications with modern tech stacks.",
-  "currently": "Currently working with TypeScript, Astro and Tailwind.",
-  "flagQuizDescription": "Improve your flag knowledge with an intelligent quiz",
-  "cloudCondenseDescription": "An elegant solution for saving cloud storage developed at a hackathon",
-  "eIdDescription": "A prototype of the swiss e-id wallet to demonstrate the risks and chances",
-  "solanaTxServerDescription": "POC for a real-time solana payment backend service",
-  "goalTrackerDescription": "My small personal solution for tracking goals, journal entries, and coaching topics",
-  "portfolioDescription": "The site you're currently looking at"
+  "projects": "Projects",
+  "view": "View projects",
+  "role": "Full-stack developer",
+  "intro": "I build web apps, mobile prototypes and backend services. Lately I’ve been working with TypeScript, Astro and Tailwind CSS.",
+  "face": "Change the computer’s expression",
+  "top": "Back to top",
+  "flag": "A quiz to help you recognise flags from around the world.",
+  "id": "A Swiss E-ID wallet prototype exploring the benefits and risks of digital identity.",
+  "cloud": "A hackathon project for reducing cloud storage use.",
+  "solana": "A proof of concept for processing Solana payments in real time.",
+  "goals": "My personal tool for tracking goals, journal entries and coaching topics.",
+  "site": "The source code for this portfolio, pixel art included."
 }

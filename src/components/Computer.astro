@@ -1,0 +1,73 @@
+---
+const { label } = Astro.props;
+---
+<button class="computer" aria-label={label} title={label} data-face="0">
+  <svg viewBox="0 0 128 104" shape-rendering="crispEdges" aria-hidden="true">
+    <defs>
+      <path id="spark" d="M4 0h1v3h1v1h3v1H6v1H5v3H4V6H3V5H0V4h3V3h1z"/>
+      <pattern id="lines" width="1" height="2" patternUnits="userSpaceOnUse"><path fill="#100f1a" opacity=".23" d="M0 0h1v1H0z"/></pattern>
+      <pattern id="keys" width="4" height="3" patternUnits="userSpaceOnUse"><path fill="#f8e6c9" d="M0 0h3v2H0z"/><path fill="#ad9691" d="M0 1h3v1H0z"/></pattern>
+      <path id="cord" d="M94 65h13v2h4v3h2v5h-2v2h-4v2H95v2h-3v5h3v3"/>
+    </defs>
+    <g fill="#ff9659" class="stars"><use href="#spark" x="10" y="29"/><use href="#spark" x="104" y="16"/><path d="M17 62h2v2h-2zm92-15h2v2h-2zM33 4h2v2h-2z"/></g>
+    <g fill="#fff1ce"><use href="#spark" x="100" y="40"/><path d="M19 13h2v3h3v2h-3v3h-2v-3h-3v-2h3zM7 51h1v2h2v1H8v2H7v-2H5v-1h2zM95 6h2v2h-2z"/></g>
+    <path fill="#08090e" d="M12 80h11v-3h85v3h9v3h-9v4h4v7h-5v2H85v3H5v-5h3v-4h7v-6h-3z"/>
+    <g fill="none"><use href="#cord" stroke="#08090e" stroke-width="4"/><use href="#cord" stroke="#918696" stroke-width="2"/></g>
+    <!-- Cabinet, stepped top and vented side -->
+    <path fill="#090912" d="M28 14h5v-2h6v-2h6V8h43v2h4v2h3v3h2v56h-2v4h-4v2h-6v2h-6v3H27v-2h-3V18h2v-2h2z"/>
+    <path fill="#d5bba5" d="M29 16h5v-2h6v-2h6v-2h41v2h4v2h2v3H29z"/>
+    <path fill="#918192" d="M74 17h6v-2h6v-2h5v2h2v2h2v53h-2v3h-4v2h-6v2h-7z"/>
+    <path fill="#655979" d="M92 17h3v53h-2v3h-4v2h-6v2h-7v-9h6v-2h5v-2h5z"/>
+    {[0,1,2,3].map(i => <g transform={`translate(${80+i*3} ${24-i})`}><path fill="#c3a799" d="M0 0h2v15H0z"/><path fill="#493f59" d="M0 0h2v14H0zM0 31h2v9H0z"/></g>)}
+    <path fill="#fff2d3" d="M29 16h45v2h2v2h1v56h-2v2H28v-2h-2V20h1v-2h2z"/>
+    <path fill="#e4ceb4" d="M30 18h44v2h2v55h-2v2H28V20h2z"/>
+    <path fill="#b49a93" d="M74 20h3v56h-2v2H28v-3h44v-2h2z"/>
+    <path fill="#77677a" d="M29 78h46v2H29z"/>
+    <!-- Recessed glass -->
+    <path fill="#fff2d3" d="M30 24h42v34h-2v2H32v-2h-2z"/>
+    <path fill="#a08b89" d="M32 22h38v2h2v32h-2v2H32v-2h-2V24h2z"/>
+    <path fill="#605465" d="M32 22h38v2H34v2h-2v28h-2V24h2z"/>
+    <path fill="#12101a" d="M36 25h30v1h2v2h1v24h-1v2h-2v1H36v-1h-2v-2h-1V28h1v-2h2z"/>
+    <path fill="#302634" d="M37 27h28v1h2v23h-2v2H37v-2h-2V29h2z"/>
+    <path fill="#53404a" d="M37 28h9v1h-7v2h-2v5h-1v-6h1z"/>
+    <g class="phosphor" fill="#ff9955">
+      <g class="smile"><path class="eyes" d="M42 34h4v8h-4zm14 0h4v8h-4z"/><path d="M46 44h2v2h6v-2h2v3h-2v1h-6v-1h-2z"/></g>
+      <path class="heart" d="M43 34h2v-2h4v2h4v-2h4v2h2v7h-2v2h-2v2h-2v2h-4v-2h-2v-2h-2v-2h-2z"/>
+      <path class="shell" d="M41 34h3v2h3v2h3v4h-3v2h-3v2h-3v-4h3v-4h-3zm10 10h11v3H51z"/>
+    </g>
+    <path fill="url(#lines)" d="M35 28h32v24H35z"/>
+    <!-- Case badge, disk slot, LED and speaker -->
+    <path fill="#aa847d" d="M31 63h7v7h-7zm19 0h21v4H50z"/>
+    <path fill="#ff743c" d="M31 63h6v6h-6z"/><path fill="#fff1d2" d="M33 64h2v1h1v2h-1v1h-2v-1h-1v-2h1z"/>
+    <path fill="#352f40" d="M51 64h19v2H51zM66 69h4v2h-4z"/><path fill="#91ecaf" d="M67 69h2v1h-2z"/>
+    {Array.from({length: 6}, (_,i) => <rect x={43+i*2} y="70" width="1" height="3" fill="#94807e"/>)}
+    <!-- Keyboard and mouse -->
+    <path fill="#100f19" d="M20 81h57v2h2v4h2v4h2v6H9v-6h3v-4h4v-3h4z"/>
+    <path fill="#ad9795" d="M21 83h55v2h2v4h2v2h1v4H11v-3h2v-3h4v-3h4z"/>
+    <path fill="#ffefd2" d="M21 83h54v2h2v4h2v3H13v-2h3v-3h3v-2h2z"/>
+    <path fill="#655875" d="M22 84h52v3h2v4H17v-2h2v-2h3z"/>
+    <path fill="url(#keys)" d="M22 84h52v3h2v4H17v-2h2v-2h3z"/>
+    <path fill="#ff8245" d="M22 84h5v2h-5zm46 3h7v2h-7z"/><path fill="#dac4ad" d="M32 89h23v2H32z"/>
+    <path fill="#9b8690" d="M90 87h10v2h3v2h2v4H89v-2h-2v-4h3z"/><path fill="#f4dfbd" d="M90 87h9v2h2v1h2v2H90v-1h-2v-2h2z"/><path fill="#7a6876" d="M94 87h2v2h-2zm-4 2h10v1H90z"/>
+  </svg>
+</button>
+<style>
+  .computer {position:relative; width:100%; isolation:isolate; touch-action:manipulation}
+  .computer::before {content:'';position:absolute;inset:-8% -4%;z-index:-1;background:radial-gradient(#655c70 1px, transparent 1.3px) center / 16px 16px;mask-image:radial-gradient(ellipse,#000 20%,transparent 73%)}
+  .phosphor {filter:drop-shadow(0 0 2px #ff74299e)}
+  .heart,.shell,[data-face='1'] .smile,[data-face='2'] .smile {display:none}
+  [data-face='1'] .heart,[data-face='2'] .shell {display:block}
+  @media (prefers-reduced-motion:no-preference) {
+    .eyes {transform-origin:center; transform-box:fill-box; animation:blink 5s infinite}
+    .stars {animation:float 3s ease-in-out infinite alternate}
+    button:hover .phosphor {transform:translateY(-1px)}
+    @keyframes blink {0%,90%,96%,100%{transform:scaleY(1)} 93%{transform:scaleY(.18)}}
+    @keyframes float {to{transform:translateY(-2px)}}
+  }
+</style>
+<script>
+  const computer = document.querySelector<HTMLButtonElement>('.computer')!;
+  computer.addEventListener('click', () => {
+    computer.dataset.face = String((Number(computer.dataset.face) + 1) % 3);
+  });
+</script>
