@@ -9,10 +9,10 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@astrojs/tailwind": "^5.1.0",
     "@fontsource-variable/space-grotesk": "^5.3.1",
     "@fontsource/ibm-plex-mono": "^5.3.2",
-    "astro": "^5.0.0",
-    "tailwindcss": "^3.4.17"
+    "@tailwindcss/vite": "^4.3.5",
+    "astro": "^7.5.3",
+    "tailwindcss": "^4.3.5"
   }
 }
